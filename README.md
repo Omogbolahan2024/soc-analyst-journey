@@ -1,4 +1,4 @@
-# Soc-Analyst-Journey
+# SOC-Analyst-Journey
 # My SOC Analyst Journey
 Started: 1st July, 2026
 Goal: Become a Tier 1 SOC Analyst
@@ -8,7 +8,7 @@ Goal: Become a Tier 1 SOC Analyst
 - Extension Pack installed
 - Ready to create virtual machines
 
-  # Task 2 — VM Downloads
+# Task 2 — VM Downloads
 
 ## Files Downloaded
 | File | Purpose | Size | Source |
